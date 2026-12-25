@@ -1,0 +1,11 @@
+{
+  "name": "cal-tools",
+  "owner": { "name": "Cal" },
+  "plugins": [
+    {
+      "name": "cal-skills",
+      "source": "./plugins/cal-skills",
+      "description": "Cal's shared Claude Code skills"
+    }
+  ]
+}
