@@ -1,11 +1,11 @@
 {
-  "name": "cal-tools",
-  "owner": { "name": "Cal" },
+  "name": "speed-tools",
+  "owner": { "name": "calxan-ctrl" },
   "plugins": [
     {
-      "name": "cal-skills",
-      "source": "./plugins/cal-skills",
-      "description": "Cal's shared Claude Code skills"
+      "name": "speed-up",
+      "source": "./plugins/speed-up",
+      "description": "Find what is slow in a game or app, fix it, and prove it"
     }
   ]
 }
